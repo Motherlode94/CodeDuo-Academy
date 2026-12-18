@@ -211,3 +211,7 @@ Le test Playwright `tests/pair-two-browsers.e2e.mjs` utilise **deux contextes Ch
 **Exécution** : GitHub → Actions → « CodeDuo two-browser production collaboration test » → Run workflow, en indiquant l'URL souhaitée (préproduction recommandée). Le workflow est **manuel** afin d'éviter d'écrire des projets de test en production à chaque push. Les comptes de test peuvent conserver le salon et les fichiers de cet essai ; utiliser une base et des comptes de test réservés au QA si l'on souhaite une remise à zéro.
 
 **Interprétation** : les tests Node du Durable Object et les vérifications 401 ne suffisent pas à déclarer la collaboration validée. Seul un **run Playwright réussi sur la cible choisie** valide l'interaction à deux navigateurs. Ne pas marquer cette validation comme réussie tant que les quatre secrets ne sont pas configurés et que le run n'a pas réussi.
+
+## Version et politique de sécurité
+
+Version 0.1.0 (`package.json`). Chaque page est servie avec sa politique de sécurité (`_headers`) : tout le code vient de ce site. Prism et les polices, auparavant chargés depuis des CDN, sont servis depuis `vendor/` (voir `THIRD_PARTY_NOTICES.md`). Seules deux pages admettent les scripts écrits dans le HTML : l'atelier de projet, dont le cadre isolé hérite de la politique de la page, et la page autonome JACK22. `npm test` lance `tests/policy.test.mjs`.
