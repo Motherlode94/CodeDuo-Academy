@@ -4,3 +4,81 @@
   X-Frame-Options: DENY
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
   Strict-Transport-Security: max-age=31536000; includeSubDomains
+
+# Politique de sécurité (CSP), posée page par page pour que deux règles ne s'additionnent jamais.
+# Chaque page a deux adresses (avec et sans .html). Tout le code vient de ce site ; la seule liaison hors HTTP est le temps réel du binôme (wss).
+# 'unsafe-inline' sur style-src : les pages écrivent des styles dans leurs balises.
+/admin
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' wss://codeduo-academy.pages.dev wss://*.codeduo-academy.pages.dev; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'
+
+/admin.html
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' wss://codeduo-academy.pages.dev wss://*.codeduo-academy.pages.dev; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'
+
+/arcade
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' wss://codeduo-academy.pages.dev wss://*.codeduo-academy.pages.dev; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'
+
+/arcade.html
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' wss://codeduo-academy.pages.dev wss://*.codeduo-academy.pages.dev; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'
+
+/connexion
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' wss://codeduo-academy.pages.dev wss://*.codeduo-academy.pages.dev; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'
+
+/connexion.html
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' wss://codeduo-academy.pages.dev wss://*.codeduo-academy.pages.dev; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'
+
+/cours
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' wss://codeduo-academy.pages.dev wss://*.codeduo-academy.pages.dev; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'
+
+/cours.html
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' wss://codeduo-academy.pages.dev wss://*.codeduo-academy.pages.dev; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'
+
+/cours-mao
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' wss://codeduo-academy.pages.dev wss://*.codeduo-academy.pages.dev; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'
+
+/cours-mao.html
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' wss://codeduo-academy.pages.dev wss://*.codeduo-academy.pages.dev; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'
+
+/etudiant
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' wss://codeduo-academy.pages.dev wss://*.codeduo-academy.pages.dev; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'
+
+/etudiant.html
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' wss://codeduo-academy.pages.dev wss://*.codeduo-academy.pages.dev; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'
+
+/
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' wss://codeduo-academy.pages.dev wss://*.codeduo-academy.pages.dev; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'
+
+/index.html
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' wss://codeduo-academy.pages.dev wss://*.codeduo-academy.pages.dev; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'
+
+/mao
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' wss://codeduo-academy.pages.dev wss://*.codeduo-academy.pages.dev; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'
+
+/mao.html
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' wss://codeduo-academy.pages.dev wss://*.codeduo-academy.pages.dev; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'
+
+/projets
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' wss://codeduo-academy.pages.dev wss://*.codeduo-academy.pages.dev; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'
+
+/projets.html
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' wss://codeduo-academy.pages.dev wss://*.codeduo-academy.pages.dev; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'
+
+/studio-mao
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' wss://codeduo-academy.pages.dev wss://*.codeduo-academy.pages.dev; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'
+
+/studio-mao.html
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' wss://codeduo-academy.pages.dev wss://*.codeduo-academy.pages.dev; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'
+
+# L'atelier exécute le projet de l'élève dans un cadre isolé qui porte sa propre politique (aucune connexion, aucun accès au site).
+# Ce cadre hérite de la politique de la page : les scripts écrits dans le HTML doivent donc y être permis.
+/atelier-projet
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' wss://codeduo-academy.pages.dev wss://*.codeduo-academy.pages.dev; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'
+
+/atelier-projet.html
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' wss://codeduo-academy.pages.dev wss://*.codeduo-academy.pages.dev; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'
+
+# Page autonome JACK22 : tout son code est écrit dans la page.
+/JACK22-STUDIO-LOT8.9-ORBITE
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' wss://codeduo-academy.pages.dev wss://*.codeduo-academy.pages.dev; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'
+
+/JACK22-STUDIO-LOT8.9-ORBITE.html
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' wss://codeduo-academy.pages.dev wss://*.codeduo-academy.pages.dev; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'
